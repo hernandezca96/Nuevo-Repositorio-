@@ -1,1 +1,5 @@
-﻿.venv/nvenv/n.idea/n.pytest_cache/n__pycache__/
+﻿.venv/
+venv/
+.idea/
+.pytest_cache/
+__pycache__/
